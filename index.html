@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Laboratorio 16</title>
+    <script src="prueba11.js" defer></script>
+    <style>
+        table {
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        th, td {
+            border: 1px solid black;
+            padding: 6px 12px;
+        }
+
+        .btn {
+            cursor: pointer;
+            margin-right: 5px;
+        }
+  </style>
+
+</head>
+<body>
+    <h2>CRUD de Usuarios</h2>
+
+    <form id="form">
+        <input type="text" id="nombre" placeholder="Nombre">
+        <input type="number" id="edad" placeholder="Edad">
+        <button type="submit" id="btn-guardar">Guardar</button>
+    </form>
+
+    <table>
+        <thead>
+        <tr>
+            <th>Nombre</th>
+            <th>Edad</th>
+            <th>Acciones</th>
+        </tr>
+        </thead>
+        <tbody id="tbody"></tbody>
+    </table>
+</body>
+</html>
